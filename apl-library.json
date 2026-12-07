@@ -2,7 +2,7 @@
   "name": "ctypes_dlpack",
   "package": "ctypes-dlpack",
   "version": "1.0.0",
-  "title": "مكتبة ctypes_dlpack — مكتبة ctypes_dlpack للغة APL للغة APL",
+  "title": "مكتبة ctypes_dlpack للغة APL",
   "description": "مكتبة ctypes_dlpack للغة APL. كلمات عربية للغة APL تلف حزمة ctypes_dlpack.",
   "entry": "ctypes_dlpack_funcs.py",
   "license": "PSF-2.0",
